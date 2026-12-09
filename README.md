@@ -1,18 +1,18 @@
-<img src="images/header.jpg" width="100%" alt="Dimath Jayasinghe. Backend and systems engineering, Computer Science undergraduate at UCSC, Colombo.">
+<img src="images/header.png" width="100%" alt="Dimath Jayasinghe. Final-year CS student at UCSC, University of Colombo, Sri Lanka. Backend and systems engineering. A QR code links to dimathjayasinghe.is-a.dev.">
 
-Computer Science undergraduate at the University of Colombo School of Computing (UCSC), graduating April 2027.
+Final-year CS student at UCSC, University of Colombo, Sri Lanka. Graduating April 2027.
 
 I build backend services, network servers and real-time systems, and I like going down to the protocol level to understand how things work. **Open to remote software engineering internships and graduate roles.**
 
-[Portfolio](https://dimathjayasinghe.is-a.dev) · [Email](mailto:dimathjayasinghe@gmail.com) · [LinkedIn](https://www.linkedin.com/in/dimath-jayasinghe/) · [HackerRank](https://www.hackerrank.com/profile/Dimath_Jaya)
+[Portfolio](https://dimathjayasinghe.is-a.dev) · [Email](mailto:dimathjayasinghe@gmail.com) · [LinkedIn](https://www.linkedin.com/in/dimath-jayasinghe/) · [HackerRank](https://www.hackerrank.com/profile/Dimath_Jaya) · [Hashnode](https://dimathjayasinghe.hashnode.dev) · [dev.to](https://dev.to/dimathjayasinghe)
 
 ## Projects
 
 > **[wsrv](https://github.com/DimathJayasinghe/wsrv)** &nbsp;<sub>`C++23` `Linux` `TLS` `Docker` `Prometheus`</sub><br>
 > WebSocket server written from scratch in C++23 (RFC 6455), with no Boost, Asio or WebSocket library. TLS, compression, rooms and pub/sub, PHP and JavaScript clients, multi-arch Docker images. **Passes all 517 Autobahn|Testsuite cases** and runs clean under ASan, UBSan and TSan. [Try the chat demo](https://github.com/DimathJayasinghe/wsrv-chat-demo).
 
-> **[Serendeva](https://github.com/Serendeva)** &nbsp;<sub>`NestJS` `PostgreSQL` `Prisma` `Redis` `BullMQ` `Socket.IO`</sub><br>
-> AI wardrobe and fashion platform, in development by a team of five. I lead the repository and releases and work on the backend: the outfit-suggestion API that sends jobs to a Python AI worker, the real-time notification gateway, rate limiting and idempotent requests. **Top contributor** in the private team repository.
+> **[Serendeva](https://github.com/Serendeva/Serendeva-Platform)** &nbsp;<sub>`NestJS` `PostgreSQL` `Prisma` `Redis` `BullMQ` `Socket.IO`</sub><br>
+> AI wardrobe and fashion platform, in development by a team of five. I lead the repository and releases and work on the backend: the outfit-suggestion API that sends jobs to a Python AI worker, the real-time notification gateway, rate limiting and idempotent requests. **Top contributor.** Both repositories are public: the [platform](https://github.com/Serendeva/Serendeva-Platform) and the [AI worker](https://github.com/Serendeva/Serendeva-AI).
 
 > **[poker-credits](https://github.com/DimathJayasinghe/poker-credits)** &nbsp;<sub>`Rust` `tokio` `axum` `Flutter`</sub><br>
 > Replaces chips at an in-person poker table. A deterministic Rust game engine and a tokio WebSocket server run inside the app, so players join over local Wi-Fi with no internet. **Published on the Microsoft Store.**

@@ -2,7 +2,7 @@
 
 Final-year CS student at UCSC, University of Colombo, Sri Lanka. Graduating April 2027.
 
-I build backend services, network servers and real-time systems, and I like going down to the protocol level to understand how things work. **Open to remote software engineering internships and graduate roles.**
+I build backend services, network servers and real-time systems, and I like going down to the protocol level to understand how things work.
 
 [Portfolio](https://dimathjayasinghe.is-a.dev) · [Email](mailto:dimathjayasinghe@gmail.com) · [LinkedIn](https://www.linkedin.com/in/dimath-jayasinghe/) · [HackerRank](https://www.hackerrank.com/profile/Dimath_Jaya) · [Hashnode](https://dimathjayasinghe.hashnode.dev) · [dev.to](https://dev.to/dimathjayasinghe)
 
@@ -18,7 +18,7 @@ I build backend services, network servers and real-time systems, and I like goin
 > Replaces chips at an in-person poker table. A deterministic Rust game engine and a tokio WebSocket server run inside the app, so players join over local Wi-Fi with no internet. **Published on the Microsoft Store.**
 
 > **[Academic LMS](https://github.com/DimathJayasinghe/LMS)** &nbsp;<sub>`Node.js` `Express` `PostgreSQL` `Redis` `BullMQ` `Next.js`</sub><br>
-> Learning management system for a tuition institute with about 1,200 students, in development. Role-based access, online exams, PayHere payments and protected video, running on a single VPS with Docker Compose.
+> Learning management system for a tuition institute, in development. Role-based access, online exams, PayHere payments and protected video, running on a single VPS with Docker Compose.
 
 > **[GRADLINK](https://github.com/DimathJayasinghe/GRADLINK)** &nbsp;<sub>`PHP` `MySQL`</sub><br>
 > UCSC alumni network built from scratch in PHP and MySQL with custom routing and sessions and no frameworks. 2nd-year group project of four, **led by me**.

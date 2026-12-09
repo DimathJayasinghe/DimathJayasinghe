@@ -4,7 +4,7 @@ Final-year CS student at UCSC, University of Colombo, Sri Lanka. Graduating Apri
 
 I build backend services, network servers and real-time systems, and I like going down to the protocol level to understand how things work.
 
-[Portfolio](https://dimathjayasinghe.is-a.dev) · [Email](mailto:dimathjayasinghe@gmail.com) · [LinkedIn](https://www.linkedin.com/in/dimath-jayasinghe/) · [HackerRank](https://www.hackerrank.com/profile/Dimath_Jaya) · [Hashnode](https://dimathjayasinghe.hashnode.dev) · [dev.to](https://dev.to/dimathjayasinghe)
+[Portfolio](https://dimathjayasinghe.is-a.dev) · [CV](https://dimathjayasinghe.is-a.dev/cv/) · [Email](mailto:dimathjayasinghe@gmail.com) · [LinkedIn](https://www.linkedin.com/in/dimath-jayasinghe/) · [HackerRank](https://www.hackerrank.com/profile/Dimath_Jaya) · [Hashnode](https://dimathjayasinghe.hashnode.dev) · [dev.to](https://dev.to/dimathjayasinghe)
 
 ## Projects
 

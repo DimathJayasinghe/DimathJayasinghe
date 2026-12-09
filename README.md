@@ -4,7 +4,7 @@ Computer Science undergraduate at the University of Colombo School of Computing 
 
 I build backend services, network servers and real-time systems, and I like going down to the protocol level to understand how things work. **Open to remote software engineering internships and graduate roles.**
 
-[Email](mailto:dimathjayasinghe@gmail.com) · [LinkedIn](https://www.linkedin.com/in/dimath-jayasinghe/) · [HackerRank](https://www.hackerrank.com/profile/Dimath_Jaya)
+[Portfolio](https://dimathjayasinghe.is-a.dev) · [Email](mailto:dimathjayasinghe@gmail.com) · [LinkedIn](https://www.linkedin.com/in/dimath-jayasinghe/) · [HackerRank](https://www.hackerrank.com/profile/Dimath_Jaya)
 
 ## Projects
 

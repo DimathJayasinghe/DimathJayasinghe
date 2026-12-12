@@ -1,6 +1,6 @@
 <img src="images/header.png" width="100%" alt="Dimath Jayasinghe. Final-year CS student at UCSC, University of Colombo, Sri Lanka. Backend and systems engineering. A QR code links to dimathjayasinghe.is-a.dev.">
 
-Final-year CS student at UCSC, University of Colombo, Sri Lanka. Graduating April 2027.
+Computer Science undergraduate at the University of Colombo School of Computing (UCSC), graduating June 2027.
 
 I build backend services, network servers and real-time systems, and I like going down to the protocol level to understand how things work.
 
@@ -15,7 +15,7 @@ I build backend services, network servers and real-time systems, and I like goin
 > AI wardrobe and fashion platform, in development by a team of five. I lead the repository and releases and work on the backend: the outfit-suggestion API that sends jobs to a Python AI worker, the real-time notification gateway, rate limiting and idempotent requests. **Top contributor.** Both repositories are public: the [platform](https://github.com/Serendeva/Serendeva-Platform) and the [AI worker](https://github.com/Serendeva/Serendeva-AI).
 
 > **[poker-credits](https://github.com/DimathJayasinghe/poker-credits)** &nbsp;<sub>`Rust` `tokio` `axum` `Flutter`</sub><br>
-> Replaces chips at an in-person poker table. A deterministic Rust game engine and a tokio WebSocket server run inside the app, so players join over local Wi-Fi with no internet. **Published on the Microsoft Store.**
+> Replaces chips at an in-person poker table. A deterministic Rust game engine and a tokio WebSocket server run inside the app, so players join over local Wi-Fi with no internet. **Published on the Microsoft Store and Google Play.**
 
 > **[Academic LMS](https://github.com/DimathJayasinghe/LMS)** &nbsp;<sub>`Node.js` `Express` `PostgreSQL` `Redis` `BullMQ` `Next.js`</sub><br>
 > Learning management system for a tuition institute, in development. Role-based access, online exams, PayHere payments and protected video, running on a single VPS with Docker Compose.
